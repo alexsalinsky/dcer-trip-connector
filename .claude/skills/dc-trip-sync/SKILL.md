@@ -16,13 +16,19 @@ loaded and stop.
 
 ## When this runs
 
-Trigger on any of:
-- The user is planning travel in conversation ("I'll be in Lisbon in March").
-- A trip doc or travel note the user keeps is created or changed.
-- New flight or hotel events appear on the user's calendar.
+**Triggers** (how the skill starts):
+- The user mentions travel in conversation ("I'll be in Lisbon in March"). The
+  assistant matches this skill's description and invokes it.
+- The user invokes the skill directly ("sync my trip to DC").
 
-Detection is automatic; the push is always suggested, never automatic. Nothing
-reaches DC without explicit user confirmation.
+The skill does not watch the calendar or files in the background. Once it is
+running, it reads the trip details from whatever is available: what the user said,
+a trip doc the user keeps, or flight and hotel events on a calendar the assistant
+can access (see step 1). Background or scheduled detection is a separate setup the
+user adds themselves; it is not part of this skill.
+
+The push is always suggested, never automatic. Nothing reaches DC without explicit
+user confirmation.
 
 ## Workflow
 

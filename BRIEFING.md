@@ -14,12 +14,17 @@ even flags people I have crossed paths with at past DC events.
 I packaged it as a free, open skill any DCer can install. Works with Claude Code,
 Codex, Gemini, Cursor, and Copilot.
 
-*What it does*
-- Detects a trip you are planning and offers to add it to DC
-- Surfaces who will actually be in town (confirmed visitors vs home-based members)
-- Ranks them against what you care about: shared interests, potential clients,
-  potential friends
-- Shows DC events overlapping your trip and the local chapter
+*How it works*
+You just tell your AI assistant about a trip, like "I'll be in Lisbon in September."
+That is the trigger. The skill then offers to add the trip to DC, and once you say
+yes it writes back who to meet there: who is actually in town, people ranked by
+what you care about, DC events during your dates, and the local chapter.
+
+*What it surfaces*
+- Who will really be around (confirmed visitors vs home-based members who may be away)
+- People ranked against your interests, potential clients, and potential friends
+- DC events overlapping your trip, and the local chapter
+- Anyone you have crossed paths with at past DC events
 
 *Setup is one thing*: your DC Member API key. No accounts, no cost.
 
